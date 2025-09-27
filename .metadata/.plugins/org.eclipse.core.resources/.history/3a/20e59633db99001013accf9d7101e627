@@ -1,0 +1,6 @@
+package com.sathya.restapi.exception;
+
+public class IllegalDepartmentArgumentException extends IllegalArgumentException{
+	public
+
+}

@@ -1,0 +1,10 @@
+package com.sathya.restapi.models;
+
+import java.time.LocalDateTime;
+
+public class APIErrorResponse {
+	private String message;
+	private  LocalDateTime dateTime;
+	private int statusCode;
+
+}

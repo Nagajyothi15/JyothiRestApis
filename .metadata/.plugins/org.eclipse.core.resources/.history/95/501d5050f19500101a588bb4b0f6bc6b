@@ -1,0 +1,20 @@
+spring.application.name=RestApiProject
+
+server.port=8009
+# Database Configuration
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=12345
+
+#generate the query 
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+#show SQL queries
+spring.jpa.show-sql = true
+
+#Format SQL Queeries for readability
+spring.jpa.properties.hibernate.format_sql = true
+
+# Enable H2 Console
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console

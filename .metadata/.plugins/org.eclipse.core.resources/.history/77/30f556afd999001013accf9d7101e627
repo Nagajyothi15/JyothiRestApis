@@ -1,0 +1,5 @@
+package com.sathya.restapi.contoller;
+
+public class EmployeeControllerAdvice {
+
+}

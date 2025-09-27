@@ -1,0 +1,8 @@
+package com.sathya.restapi.exception;
+
+public class MethodArgumentNotValidException {
+	public MethodArgumentNotValidException(String message) {
+		super(message);
+	}
+
+}

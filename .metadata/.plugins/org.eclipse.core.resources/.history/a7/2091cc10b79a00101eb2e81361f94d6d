@@ -1,0 +1,5 @@
+package com.sathya.aop.repository;
+
+public interface EmployeeRepository {
+
+}

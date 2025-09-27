@@ -1,0 +1,48 @@
+package com.sathya.restapi.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.sathya.restapi.models.Employee;
+import com.sathya.restapi.repository.EmployeeRepository;
+@Service
+public class EmployeeService {
+	@Autowired
+	EmployeeRepository employeeRepository;
+
+	public void saveEmployeeData(Employee employee) {
+		
+//		// 1. Department validation
+//        if (!(employee.getDept().equalsIgnoreCase("HR") ||
+//              employee.getDept().equalsIgnoreCase("Dev") ||
+//              employee.getDept().equalsIgnoreCase("Tester"))) {
+//            throw new RuntimeException("Dept is not valid");
+//        }
+//
+//        // 2. Format department (first letter uppercase, rest lowercase)
+//        employee.setDept(capitalize(employee.getDept()));
+//
+//        // 3. Salary > 30000 → add 10% bonus
+//        if (employee.getSalary() > 30000) {
+//            employee.setSalary(employee.getSalary() + (employee.getSalary() * 0.10));
+//        }
+//
+//        // 4. Calculate PF = 5% of salary
+//        double pf = employee.getSalary() * 0.05;
+//        employee.setPf(pf);
+//
+//        // 5. Calculate Tax = 10% of salary
+//        double tax = employee.getSalary() * 0.10;
+//        employee.setTax(tax);
+//
+//        // 6. Gender validation
+//        if (!(employee.getGender().equalsIgnoreCase("M") ||
+//              employee.getGender().equalsIgnoreCase("F"))) {
+//            throw new RuntimeException("Gender must be M or F");
+//        }
+
+        // 7. Save to repository
+        employeeRepository.save(employee);
+    }
+
+}
